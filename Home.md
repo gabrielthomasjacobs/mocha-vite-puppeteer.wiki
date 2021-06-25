@@ -24,19 +24,19 @@ Q/A:
 <details>
   <summary>Add Chai with _should_ syntax support?</summary>
   
-  Modify the test.html file to:  
+  Modify the test.html file to:  \
     `...
     <script src="node_modules/chai/chai.js"></script>  \
-    <script type="module">
-      import "mocha";
-      chai.should();
-      mocha.setup({ "ui": "bdd" });
+    <script type="module">  \
+      import "mocha";  \
+      chai.should();  \
+      mocha.setup({ "ui": "bdd" });  \
     </script>
     ...`
 
    Additionally, you can add  \
    `
-    <script src="node_modules/sinon-chai/lib/sinon-chai.js"></script>  
+    <script src="node_modules/sinon-chai/lib/sinon-chai.js"></script>  \
     <script src="node_modules/sinon/pkg/sinon.js"></script>
    `  \
    After the chai script (before the module script) to enable sinon and sinon-chai support.
