@@ -19,3 +19,25 @@ Q/A:
   It will look something like this:
   ![](https://user-images.githubusercontent.com/1202959/123326164-2c6b1700-d539-11eb-8b83-f5d5a50e8105.png)
 </details>
+
+
+<details>
+  <summary>Add Chai with Should Support?</summary>
+  
+  Modify the test.html file to:
+    `...
+    <script src="node_modules/chai/chai.js"></script>
+    <script type="module">
+      import "mocha";
+      chai.should();
+      mocha.setup({ "ui": "bdd" });
+    </script>
+    ...`
+
+   Additionally, you can add
+   `
+    <script src="node_modules/sinon-chai/lib/sinon-chai.js"></script>
+    <script src="node_modules/sinon/pkg/sinon.js"></script>
+   `  
+   After the chai script (before the module script) to enable sinon and sinon-chai support.
+</details>
