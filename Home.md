@@ -22,7 +22,7 @@ Q/A:
 
 
 <details>
-  <summary>Add Chai with _should_ syntax support?</summary>
+  <summary>Add Chai with should syntax support?</summary>
   
   Modify the test.html file to:  \
     `...
