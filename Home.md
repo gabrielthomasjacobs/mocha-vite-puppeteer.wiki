@@ -13,7 +13,8 @@ Q/A:
   <div id="mocha"></div>
   Edit node_modules/mocha-vite-puppeteer/cli.js and set debug = true;
   Then run "npm test" (which runs mocha-vite-puppeteer
-  Then open http://localhost:3001/test_debug.html in an ordinary browser.
+  Then open http://localhost:3001/test_debug.html in an ordinary browser.  
+
   ...
 
   It will look something like this:
