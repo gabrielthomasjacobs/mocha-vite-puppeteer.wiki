@@ -4,8 +4,7 @@ Q/A:
 <details>
   <summary>Debug the test in a browser?</summary>
   
-  [From Larsthorup's comment:](https://github.com/larsthorup/mocha-vite-puppeteer/issues/7#issuecomment-867923013)
-  Thank you for you question, this should be possible!
+  [From Larsthorup's comment:](https://github.com/larsthorup/mocha-vite-puppeteer/issues/7#issuecomment-867923013)  
 
   It is not supported at the moment though. You can "hack" it by:
 
