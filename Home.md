@@ -4,7 +4,8 @@ Q/A:
 <details>
   <summary>Debug the test in a browser?</summary>
   
-  There are a few ways to do this:
+  There are a few ways to do this:  
+
   **Method 1**
   Edit node_modules/mocha-vite-puppeteer/cli.js and change the line that calls `puppeteer.launch()` to be `puppeteer.launch({headless: false})`
   This will display the browser that the specs run on.
