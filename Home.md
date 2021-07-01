@@ -4,6 +4,27 @@ Q/A:
 <details>
   <summary>Debug the test in a browser?</summary>
   
+  There are a few ways to do this:
+  **Method 1**
+  Edit node_modules/mocha-vite-puppeteer/cli.js and change the line that calls `puppeteer.launch()` to be `puppeteer.launch({headless: false})`
+  This will display the browser that the specs run on.
+
+  Then define the following function directly after the mochaprotocalplayer function:
+```
+  function delay(time) {
+    return new Promise(function(resolve) { 
+      setTimeout(resolve, time)
+    });
+  }
+```
+  Lastly, after the
+  `await page.goto(address, { waitUntil: 'domcontentloaded' });`
+  code, add the following line:
+  `await delay(20000);`
+
+  This will delay the spec execution by 20 seconds, allowing you to open the sources in the browser and place a breakpoint where needed.
+
+  **Method 2**
   [From Larsthorup's comment:](https://github.com/larsthorup/mocha-vite-puppeteer/issues/7#issuecomment-867923013)  
 
   It is not supported at the moment though. You can "hack" it by:
